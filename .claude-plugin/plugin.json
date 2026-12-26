@@ -1,6 +1,6 @@
 {
   "name": "agentenmodus",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Mach aus drei Stichworten einen frechen Jahresrückblick. Claude schreibt deinen Kassenbon für 2026. Du kannst ihn als Bild speichern und verschicken.",
   "author": {
     "name": "Agentenmodus",
@@ -8,5 +8,7 @@
   },
   "homepage": "https://agentenmodus.de/",
   "license": "UNLICENSED",
-  "displayName": "Agentenmodus"
+  "displayName": "Agentenmodus",
+  "privacyPolicyUrl": "https://github.com/derpauleder/agentenmodus-claude/blob/main/PRIVACY.md",
+  "repository": "https://github.com/derpauleder/agentenmodus-claude"
 }
