@@ -17,3 +17,7 @@ Du kannst mit „frecher“ oder „lieber etwas netter“ den Ton ändern. Kopi
 ## Was du dafür brauchst
 
 Ein paar harmlose Stichworte reichen. Lass Namen und Privates weg. Das Plugin enthält eine Anleitung für Claude. Es braucht keinen Zugriff auf deine Dateien oder andere Dienste. Der Bildeditor bekommt deine Antwort erst, wenn du sie selbst einfügst. Das Bild entsteht in deinem Browser.
+
+[Datenschutz für das Claude-Plugin und den Bildeditor](https://github.com/derpauleder/agentenmodus-claude/blob/main/PRIVACY.md)
+
+Fragen oder Probleme? Schreib an [paul@agentenmodus.de](mailto:paul@agentenmodus.de).
